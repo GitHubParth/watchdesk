@@ -1,0 +1,61 @@
+/* Watchdesk design tokens — framed-sheet direction (seed 926264808) */
+
+:root {
+  --ground: #f2f5f7;
+  --surface: #ffffff;
+  --raised: #f5f7f8;
+  --active: #e4eaee;
+  --border: #dfe4e8;
+  --rule: #edf0f2;
+  --control: #c7cfd5;
+  --text: #131618;
+  --muted: #52595e;
+  --faint: #61696e;
+
+  --accent: #1b6c80;
+  --primary: #131618;
+  --primary-ink: #ffffff;
+
+  --positive: #1e7b4f;
+  --negative: #c4242a;
+  --warning: #92400e;
+
+  --pill-positive-bg: #dcfae5;
+  --pill-positive-ink: #04250e;
+  --pill-negative-bg: #ffedea;
+  --pill-negative-ink: #831c1e;
+  --pill-warning-bg: #fffbeb;
+  --pill-warning-ink: #92400e;
+  --pill-neutral-bg: #eaedf0;
+  --pill-neutral-ink: #353a3e;
+
+  --alert-bg: #fff8f7;
+  --alert-border: #efd3cf;
+
+  --grid: #e8ecef;
+  --axis-ink: #5a6268;
+  --chart-3: #a86f0c;
+
+  --font: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --fs-title: 22px;
+  --fs-kpi: 26px;
+  --fs-body: 14px;
+  --fs-small: 12px;
+
+  --sidebar-width: 228px;
+  --topbar-height: 48px;
+  --sheet-inset: 8px;
+  --radius-sheet: 16px;
+  --radius-card: 8px;
+  --radius-control: 6px;
+  --control-height: 32px;
+  --gap: 20px;
+  --pad: 24px;
+  --nav-row: 32px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-hover: 140ms;
+  --t-ui: 180ms;
+}
